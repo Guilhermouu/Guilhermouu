@@ -54,7 +54,6 @@ Olá! Sou **Guilhermo Santos**, **Desenvolvedor Full-Stack** focado em construir
 | **[🛍️ EncantaAI](https://github.com/Guilhermouu/EncantaAI)** | E-commerce full-stack de moda em arquitetura MVC com autenticação `bcrypt`, carrinho persistente, painel administrativo, relatórios de vendas, upload via Multer e integração ViaCEP. | Node.js, Express, SQLite3, JS |
 | **[🏋️ FitCalc](https://github.com/Guilhermouu/FitCalc)** | Aplicação web em PHP 8+ (MVC + PSR-4) para cálculo, classificação e armazenamento de IMC em MySQL (PDO), com Bootstrap 5 e acessibilidade via VLibras. | PHP 8+, MySQL, Composer, Bootstrap |
 | **[🎓 InfoFácil Cursos](https://github.com/Guilhermouu/InfoFacilCursos)** | Landing page responsiva para escola de capacitação profissional com alternância de tema Claro/Escuro (Dark Mode) e formulário de matrícula com validação customizada. | HTML5, CSS3, Bootstrap 5, JS |
-| **[🍃 BancoMongoDB](https://github.com/Guilhermouu/BancoMongoDB)** | Projeto prático de integração e manipulação de banco de dados NoSQL utilizando Python e MongoDB. | Python, MongoDB |
 
 ---
 
